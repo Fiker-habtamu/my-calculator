@@ -1,0 +1,31 @@
+body{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	background-color: rgb(182, 177, 177);
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	font-weight: bold;
+}
+.btns button{
+	margin: 10px;
+	height: 75px;
+	width: 75px;
+	text-align: center;
+	cursor: pointer;
+}
+.btns button:hover{
+	opacity: 0.7;
+}
+.arthi{
+	background-color:rgb(207, 118, 28);
+}
+.arthi2{
+	background-color: gray;
+}
+.numb{
+	background-color: rgb(53, 50, 50);
+}
